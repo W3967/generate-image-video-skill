@@ -1,0 +1,5 @@
+name: "generate-image-video"
+title: "生成图片和视频"
+description: "当用户要生成图片、插画、立绘、头像、分镜，或几秒到十几秒的短视频、镜头和动态展示时使用。数据动画、动态文字、界面演示和扁平品牌短片不要用本 skill，改走 vibe-motion。"
+category: "Work and knowledge"
+include_in_prompt: true
